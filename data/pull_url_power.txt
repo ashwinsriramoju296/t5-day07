@@ -1,0 +1,1 @@
+https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M,RH2M,WS10M,ALLSKY_SFC_SW_DWN&community=RE&longitude=55.2708&latitude=25.2048&start=20261222&end=20261225&format=JSON

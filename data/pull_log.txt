@@ -1,0 +1,24 @@
+Pull log for Track 5 (Observation) day 7, Dubai site
+Site: Dubai, UAE (latitude 25.2048, longitude 55.2708)
+Pulled at UTC dates below.
+
+Source 1: Open-Meteo Air Quality API
+URL: https://air-quality-api.open-meteo.com/v1/air-quality?latitude=25.2048&longitude=55.2708&hourly=pm10,pm2_5,nitrogen_dioxide,ozone,european_aqi&timezone=UTC&past_days=3&forecast_days=1
+Pulled UTC: 2026-12-25T18:51:11Z
+HTTP status: 200
+Saved: data/raw_openmeteo_airquality.json (96 hourly rows)
+
+Source 2: Open-Meteo Forecast API (weather)
+URL: https://api.open-meteo.com/v1/forecast?latitude=25.2048&longitude=55.2708&hourly=temperature_2m,relative_humidity_2m,wind_speed_10m,shortwave_radiation&timezone=UTC&past_days=3&forecast_days=1
+Pulled UTC: 2026-12-25T18:51:12Z (approx)
+HTTP status: 200
+Saved: data/raw_openmeteo_weather.json (96 hourly rows)
+
+Source 3: NASA POWER hourly
+URL: https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M,RH2M,WS10M,ALLSKY_SFC_SW_DWN&community=RE&longitude=55.2708&latitude=25.2048&start=20261222&end=20261225&format=JSON
+Pulled UTC: 2026-12-25T18:51:13Z (approx)
+HTTP status: 200
+Saved: data/raw_nasa_power.json (96 hourly rows)
+Note: NASA POWER returned fill value -999 for ALLSKY_SFC_SW_DWN on all 96 hours,
+and for T2M, RH2M, WS10M on 72 of 96 hours (23-25 Dec). Usable cross-check data exists only for 22 Dec.
+No API was down. All three returned HTTP 200.
